@@ -1,6 +1,7 @@
 import React from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
+import AnnouncementBar from './components/AnnouncementBar';
 import ProductsPage from './pages/ProductsPage';
 import CartPage from './pages/CartPage';
 import AboutPage from './pages/AboutPage';
@@ -10,6 +11,7 @@ function App() {
     return (
         <BrowserRouter>
             <div className="app-container">
+                <AnnouncementBar />
                 <Navbar />
                 <main className="content">
                     <Routes>
